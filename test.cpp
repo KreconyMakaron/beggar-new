@@ -23,11 +23,11 @@ std::vector<Test>& getTests() {
   return tests;
 }
 
-#define TEST(name) \
-  void name(); \
-  struct name##_registrar { \
-      name##_registrar() { getTests().push_back({#name, name}); } \
-  } name##_registrar_instance; \
+#define TEST(name)                                                      \
+  void name();                                                          \
+  struct name##_registrar {                                             \
+      name##_registrar() { getTests().push_back({#name, name}); }       \
+  } name##_registrar_instance;                                          \
   void name()
 
 #define UNEQUAL(expected, actual)                                       \
@@ -41,9 +41,9 @@ std::vector<Test>& getTests() {
         UNEQUAL(expected, actual)                                       \
     }
 
-#define ASSERT(e) \
-  if(!(e)) { \
-    throw AssertionFailed(#e " is false"); \
+#define ASSERT(e)                                                       \
+  if(!(e)) {                                                            \
+    throw AssertionFailed(#e " is false");                              \
   }
 
 template<typename T>
