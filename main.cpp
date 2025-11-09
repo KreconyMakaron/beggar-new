@@ -1,5 +1,7 @@
 #include"src/beggar.hpp"
 
 int main() {
-  beggar::spawn_workers(4, BigInt(0), BigInt(1000));
+  BigInt start = 1'000'000'000;
+  BigInt end = 2'000'000'000;
+  beggar::spawn_workers(8, start, end);
 }
