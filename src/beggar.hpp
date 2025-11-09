@@ -1,9 +1,11 @@
 #pragma once
 
 #include "bigint.hpp"
+#include"display.hpp"
 
 namespace beggar {
 const std::vector<int> STARTING_DECK = {4, 4, 4, 4, 36};
+const uint64_t DECK_SIZE = 52;
 /**
  * Calculates the longest game from index to count+index seeds
  * @param id the id of the worker
