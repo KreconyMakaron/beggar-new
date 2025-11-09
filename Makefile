@@ -8,7 +8,7 @@ OBJS := $(patsubst %.cpp,$(BUILD_DIR)/%.o,$(SRCS))
 CPPFLAGS := -Wall -Wextra -std=c++17 -I./src
 
 TARGET_MAIN := main.cpp
-TARGET_EXEC := beggar
+TARGET_EXEC := run
 TEST_MAIN := test.cpp
 TEST_EXEC := tester
 
